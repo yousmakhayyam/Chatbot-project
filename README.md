@@ -23,10 +23,3 @@ A modern, responsive chatbot web application built with React. This project demo
 - CSS3
 
 ---
-
-## 📸 Preview
-
-> Add your screenshots here
-
-```md
-![Chatbot UI](./screenshots/chatbot.png)
